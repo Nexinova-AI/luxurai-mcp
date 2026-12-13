@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nexinova-AI/luxurai-mcp",
+  "title": "LuxurAI MCP Server",
+  "description": "Remote MCP server for parallel live web research (1 LC per 100 searches), AI chat, and code review.",
+  "repository": {
+    "url": "https://github.com/Nexinova-AI/luxurai-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.luxurai.in/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token with your LuxurAI API key (e.g. Bearer lxr_v1_...). Create one at https://www.luxurai.in/dashboard.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
